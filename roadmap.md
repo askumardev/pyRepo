@@ -163,11 +163,10 @@ python3 filename.py
 
 ### Existing examples
 
-- [Basics/arr_set_tuples/arr](Basics/arr_set_tuples/arr)
-- [DSA/list.py](DSA/list.py)
-- [DSA/tuples.py](DSA/tuples.py)
-- [DSA/set.py](DSA/set.py)
-- [DSA/array.py](DSA/array.py)
+- [Basics/data_structures/arr](Basics/data_structures/arr)
+- [Basics/data_structures/lists](Basics/data_structures/lists)
+- [Basics/data_structures/tuple](Basics/data_structures/tuple)
+- [Basics/data_structures/set](Basics/data_structures/set)
 - [numpy/array_demo.py](numpy/array_demo.py)
 
 ## 6. Dictionaries and Collections
@@ -194,7 +193,8 @@ python3 filename.py
 
 ### Existing examples
 
-- [DSA/dictionary.py](DSA/dictionary.py)
+- [Basics/data_structures/collections](Basics/data_structures/collections)
+- [Basics/data_structures/dict](Basics/data_structures/dict)
 - [pyNotes/dictionary.py](pyNotes/dictionary.py)
 
 ## 7. Functions
@@ -414,7 +414,9 @@ python3 filename.py
 
 ### Existing examples
 
-- [DSA](DSA)
+- [Basics/data_structures/algorithms](Basics/data_structures/algorithms)
+- [Basics/data_structures/arr](Basics/data_structures/arr)
+- [Basics/data_structures/lists](Basics/data_structures/lists)
 
 ## 14. Concurrency and Parallelism
 
