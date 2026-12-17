@@ -1,4 +1,4 @@
-# python3 Basics/data_structures/algorithms/01_binary_search.py
+# python3 Basics/data_structures/algorithms/search/01_binary_search.py
 
 def binary_search(list1, n):
   low = 0

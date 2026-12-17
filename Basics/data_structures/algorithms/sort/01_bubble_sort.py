@@ -1,4 +1,4 @@
-# python3 Basics/data_structures/algorithms/03_bubble_sort.py
+# python3 Basics/data_structures/algorithms/sort/01_bubble_sort.py
 
 def bubble_sort(list1):
   # Outer loop for traverse the entire list

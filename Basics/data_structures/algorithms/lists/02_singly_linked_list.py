@@ -1,4 +1,4 @@
-# python3 Basics/data_structures/algorithms/06_linked_list.py
+# python3 Basics/data_structures/algorithms/lists/02_singly_linked_list.py
 
 # Create a Node class to create a node
 class Node:

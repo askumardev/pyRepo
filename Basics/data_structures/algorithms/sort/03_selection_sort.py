@@ -1,4 +1,4 @@
-# python3 Basics/data_structures/algorithms/05_selection_sort.py
+# python3 Basics/data_structures/algorithms/sort/03_selection_sort.py
 
 def selectionSort(array, size):   
   for step in range(size):

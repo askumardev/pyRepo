@@ -1,4 +1,4 @@
-# python3 Basics/data_structures/algorithms/02_linear_search.py
+# python3 Basics/data_structures/algorithms/search/02_linear_search.py
 
 def linear_Search(list1, n, key):
 

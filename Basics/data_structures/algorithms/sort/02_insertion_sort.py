@@ -1,4 +1,4 @@
-# python3 Basics/data_structures/algorithms/04_insertion_sort.py
+# python3 Basics/data_structures/algorithms/sort/02_insertion_sort.py
 
 def insertion_sort(list1):
   
